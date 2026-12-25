@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.vscode/
+publish/
+.git/
+.gitignore
+README.md
+*.user
+.env
+.cache/
